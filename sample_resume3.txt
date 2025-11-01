@@ -1,0 +1,18 @@
+Name: Neha Kapoor
+Email: neha.kapoor@example.com
+Phone: (91) 98760-12345
+
+Education
+B.E. in Computer Engineering, Global Institute of Technology, 2020 - Present
+CGPA: 9.1
+
+Projects
+1. Online Voting System
+   - Developed a secure online voting system using Java and Oracle SQL.
+   - Implemented session management and form validation.
+
+2. Portfolio Website
+   - Designed a personal portfolio using HTML, CSS, and JavaScript.
+
+Skills
+Java, Oracle SQL, React, Git, REST APIs

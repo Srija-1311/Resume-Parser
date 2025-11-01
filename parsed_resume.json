@@ -1,0 +1,23 @@
+{
+  "Misc": [
+    "Name: Arjun Patel",
+    "Email: arjun.patel@example.com",
+    "Phone: 98765-43210"
+  ],
+  "Email": [
+    "arjun.patel@example.com"
+  ],
+  "Education": [
+    "Bachelor of Technology (B.Tech) in Information Technology, XYZ Institute of Technology, 2021 - Present",
+    "Percentage: 85%",
+    "- Built a client-server chat system using Python sockets."
+  ],
+  "Projects": [
+    "1. Library Management System",
+    "- Designed a database-driven web app to issue and return books.",
+    "- Used PHP and MySQL for backend logic."
+  ],
+  "Skills": [
+    "Python, C++, MySQL, HTML, CSS, Bootstrap"
+  ]
+}

@@ -1,0 +1,18 @@
+Name: Arjun Patel
+Email: arjun.patel@example.com
+Phone: 98765-43210
+
+Education
+Bachelor of Technology (B.Tech) in Information Technology, XYZ Institute of Technology, 2021 - Present
+Percentage: 85%
+
+Projects
+1. Library Management System
+   - Designed a database-driven web app to issue and return books.
+   - Used PHP and MySQL for backend logic.
+
+2. Chat Application
+   - Built a client-server chat system using Python sockets.
+
+Skills
+Python, C++, MySQL, HTML, CSS, Bootstrap

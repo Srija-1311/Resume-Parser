@@ -1,0 +1,13 @@
+SRIJA PUTNALA
+Email: srija.putnala@example.com
+Phone: (123) 456-7890
+
+EDUCATION:
+Bachelor of Technology in Computer Science, Vardhaman College of Engineering, 2023
+
+PROJECTS:
+- Sudoku Solver: Implemented backtracking + heuristic improvements in Java; GUI built using JavaFX.
+- Skin Cancer Classification: Trained EfficientNet-B0 on labeled dataset; achieved 88% accuracy.
+
+SKILLS:
+Python, Java, SQL, HTML, CSS, JavaScript, Machine Learning, TensorFlow

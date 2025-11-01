@@ -1,0 +1,18 @@
+Name: Priya Singh
+Email: priya.singh@example.com
+Phone: +91-9876543210
+
+Education
+B.Tech in Computer Science, ABC University, 2022 - Present
+CGPA: 8.9
+
+Projects
+1. Student Management System
+   - Created a Java application to manage student records using a relational database.
+   - Focused on CRUD operations and GUI design.
+
+2. Weather Forecast App
+   - Developed a Python app to fetch real-time weather data using OpenWeatherMap API.
+
+Skills
+Java, Python, SQL, HTML, CSS, JavaScript
